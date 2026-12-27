@@ -1,0 +1,53 @@
+{
+  "cff-version": "1.2.0",
+  "message": "Please cite this version of the dataset.",
+  "type": "dataset",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914"
+    }
+  ],
+  "title": "《温故知新醫學範》（難波立愿，明治九年刊，千葉大學附屬圖書館亥鼻分館，國書 300055397） / Onko chishin igakuhan — A Medical Primer from Meiji Japan, 1876",
+  "url": "https://github.com/poplolioi11/chiba-300055397-igakuhan/releases/tag/v0.1.0",
+  "version": "0.1.0",
+  "date-released": "2026-12-27",
+  "keywords": [
+    "醫學史",
+    "History of medicine",
+    "日本醫學史",
+    "History of Japanese medicine",
+    "醫學教育",
+    "Medical education",
+    "醫學教科書",
+    "Medical textbooks",
+    "醫學思想",
+    "Medical thought",
+    "漢方醫學",
+    "Kampo medicine",
+    "西洋醫學",
+    "Western medicine",
+    "醫學交流",
+    "Medical exchange",
+    "人體觀",
+    "Concepts of the body",
+    "明治時代",
+    "Meiji period",
+    "漢文訓讀",
+    "Kanbun kundoku",
+    "訓點",
+    "Reading marks",
+    "片假名",
+    "Katakana",
+    "漢文",
+    "Literary Chinese",
+    "數位人文",
+    "Digital humanities",
+    "難波立愿",
+    "溫故知新醫學範",
+    "温故知新医学範"
+  ],
+  "repository-code": "https://github.com/poplolioi11/chiba-300055397-igakuhan",
+  "license": "CC-BY-4.0"
+}
