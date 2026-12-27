@@ -10,12 +10,13 @@
   "frames": 50,
   "layout_regions": 1540,
   "units": 888,
-  "marked_groups": 3,
-  "gap_signs": 1,
-  "annotation_rows": 96,
+  "marked_groups": 71,
+  "gap_signs": 0,
+  "annotation_rows": 69,
   "reading_frames": 48,
   "reading_units": 888,
   "continuous_lines": 888,
   "observed_units": 896,
-  "pdf_pages": 49
+  "pdf_pages": 49,
+  "decisions": 2040
 }
